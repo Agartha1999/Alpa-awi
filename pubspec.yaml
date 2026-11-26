@@ -1,0 +1,61 @@
+name: alpa_nawi
+description: "AlpaÑawi - Control de Calidad de Fibra de Alpaca"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── Íconos base ──────────────────────────────────────────────────
+  cupertino_icons: ^1.0.8
+
+  # ── Inferencia YOLO en dispositivo (TFLite) ───────────────────────
+  tflite_flutter: ^0.11.0
+
+  # ── Cámara en vivo y galería ──────────────────────────────────────
+  camera: ^0.10.5+9
+  image_picker: ^1.1.2
+
+  # ── Procesamiento de imágenes ─────────────────────────────────────
+  image: ^4.2.0
+
+  # ── Tipografía moderna ────────────────────────────────────────────
+  google_fonts: ^6.2.1
+
+  # ── Permisos (cámara, almacenamiento) ────────────────────────────
+  permission_handler: ^11.3.1
+
+  # ── Gestión de estado ─────────────────────────────────────────────
+  provider: ^6.1.2
+
+  # ── Animaciones fluidas ───────────────────────────────────────────
+  flutter_animate: ^4.5.0
+
+  # ── Rutas de archivos (para guardar reportes) ─────────────────────
+  path_provider: ^2.1.3
+
+  # ── Base de datos local ────────────────────────────────────────────
+  sqflite: ^2.3.3+2
+  path: ^1.9.0
+
+  # ── Compartir reporte ─────────────────────────────────────────────
+  share_plus: ^10.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # ── Assets del proyecto ───────────────────────────────────────────
+  assets:
+    # Modelo TFLite y etiquetas de clases
+    - assets/modelos/
+    # Logo e imágenes de la app
+    - assets/imagenes/
